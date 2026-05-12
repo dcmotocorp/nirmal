@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { MapPin, Phone, Mail } from "lucide-react";
 import imgHero from "figma:asset/e224fcf929b54997a7bda8656536163c7871d9e1.png";
-import imgMap from "figma:asset/93c5c50adc5e961b2ec5c2ec72e0e5d0a8f6a14a.png";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -17,6 +16,8 @@ export default function Contact() {
     message: "",
     consent: false,
   });
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitStatus, setSubmitStatus] = useState<"idle" | "success" | "error">("idle");
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     const { name, value, type } = e.target;
@@ -26,9 +27,48 @@ export default function Contact() {
     }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    alert("Thank you for your message! We will get back to you soon.");
+    setIsSubmitting(true);
+    setSubmitStatus("idle");
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/nivaran@niwawatchfoundation.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          "First Name": formData.firstName,
+          "Last Name": formData.lastName,
+          Email: formData.email,
+          Phone: formData.phone,
+          Location: formData.location,
+          "Preferred Contact": formData.preferredContact,
+          Subject: formData.subject,
+          Organization: formData.organization,
+          "Support Type": formData.supportType,
+          Message: formData.message,
+          _subject: `Contact Form: ${formData.subject} – ${formData.firstName} ${formData.lastName}`,
+          _captcha: "false",
+        }),
+      });
+      const data = await response.json();
+      if (data.success === "true" || data.success === true) {
+        setSubmitStatus("success");
+        setFormData({
+          firstName: "", lastName: "", email: "", phone: "",
+          location: "", preferredContact: "", subject: "",
+          organization: "", supportType: "", message: "", consent: false,
+        });
+      } else {
+        setSubmitStatus("error");
+      }
+    } catch {
+      setSubmitStatus("error");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -211,12 +251,24 @@ export default function Contact() {
                 </label>
               </div>
 
+              {submitStatus === "success" && (
+                <div className="rounded-md bg-green-50 border border-green-200 px-4 py-3 text-sm text-green-700">
+                  Thank you! Your message has been sent. We will get back to you soon.
+                </div>
+              )}
+              {submitStatus === "error" && (
+                <div className="rounded-md bg-red-50 border border-red-200 px-4 py-3 text-sm text-red-700">
+                  Something went wrong. Please try again or email us directly at{" "}
+                  <a href="mailto:nivaran@niwawatchfoundation.com" className="underline">nivaran@niwawatchfoundation.com</a>.
+                </div>
+              )}
               <button
                 type="submit"
-                className="px-10 py-3 rounded-md font-semibold text-white text-sm hover:opacity-90 transition-opacity"
+                disabled={isSubmitting}
+                className="px-10 py-3 rounded-md font-semibold text-white text-sm hover:opacity-90 transition-opacity disabled:opacity-60 disabled:cursor-not-allowed"
                 style={{ background: "#E6A020" }}
               >
-                SUBMIT
+                {isSubmitting ? "SENDING..." : "SUBMIT"}
               </button>
             </form>
           </div>
@@ -230,10 +282,15 @@ export default function Contact() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
             {/* Map */}
             <div className="rounded-xl overflow-hidden shadow-md">
-              <img
-                src={imgMap}
-                alt="NIVARAN location map"
-                className="w-full h-64 md:h-80 object-cover"
+              <iframe
+                title="NIVARAN Office Location"
+                src="https://maps.google.com/maps?q=Vipul+Belmonte+Golf+Course+Road+Sector+53+Gurgaon+Haryana+122011+India&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="320"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
               />
             </div>
             {/* Contact Details */}
