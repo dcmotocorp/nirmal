@@ -1,8 +1,8 @@
 import { Link } from "react-router";
 import { CheckCircle, ArrowRight } from "lucide-react";
-import imgHero from "figma:asset/38419e6e313e999f9c23655a4e59a1b3de90b9fb.png";
-import imgWhyNivaran from "figma:asset/bc5fbd489c5a8f03b6d1ff6880fd3dffe1f70c03.png";
-import imgVision from "figma:asset/e2f2bf24b30ea9f7dade49a2466689b3254d58d3.png";
+import imgHero from "../../assets/homepagebg.png";
+import imgWhyNivaran from "../../assets/home.png";
+import imgVision from "../../assets/vision5.png";
 import imgLegal from "figma:asset/19f7a5160158d8c5c1d3ae075fc5b9654662ac55.png";
 import imgGovernance from "figma:asset/3f47a62f1c9812db4061cf0e5d9311f470b5cd86.png";
 import imgPolicy from "figma:asset/9f605a97e57ce8c7a478dc75e019b00b5247fcc5.png";
@@ -20,33 +20,28 @@ export default function Home() {
   return (
     <div>
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-[#FFF8ED]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 lg:py-20">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-            <div>
-              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight">
-                Professionalizing Urban Governance,{" "}
-                <span style={{ color: "#915B24" }}>Empowering Residents,</span> and Strengthening Communities.
+      <section className="bg-[#FFF8ED] py-8 md:py-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="relative overflow-hidden rounded-2xl shadow-lg">
+            <img
+              src={imgHero}
+              alt="Urban governance community"
+              className="w-full h-80 sm:h-96 md:h-[28rem] object-cover contrast-110 saturate-110 brightness-105"
+            />
+            <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6 md:px-16">
+              <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 leading-tight max-w-3xl mb-4" style={{ textShadow: "0 1px 4px rgba(255,255,255,0.7)" }}>
+                Professionalizing Urban Governance, Empowering Residents, and Strengthening Communities.
               </h1>
-              <p className="mt-4 text-sm md:text-base text-gray-600 leading-relaxed max-w-lg">
-                NIVARAN Niwaatch Foundation is a non-profit organization that works to empower residents and improve urban governance through structured advisory, transparent processes, and community-focused initiatives (RWAs) through legal pathways, governance frameworks, and capacity-building programs that ensure community living.
+              <p className="text-sm md:text-base text-gray-800 leading-relaxed max-w-xl mb-7 bg-white/30 rounded-lg px-4 py-2 backdrop-blur-[1px]">
+                NIVARAN RWA Watch Foundation is a Section 8 non-profit organization that acts as an independent regulatory advisory partner, collaborating with corporate CSR initiatives to strengthen Resident Welfare Associations (RWAs) through legal guidance, governance reform, and accountability systems.
               </p>
-              <div className="mt-6">
-                <Link
-                  to="/contact"
-                  className="inline-block px-7 py-3 rounded-md font-semibold text-white text-sm hover:opacity-90 transition-opacity"
-                  style={{ background: "#E6A020" }}
-                >
-                  GET SUPPORT
-                </Link>
-              </div>
-            </div>
-            <div className="relative">
-              <img
-                src={imgHero}
-                alt="Urban governance community"
-                className="w-full h-64 sm:h-80 md:h-96 object-cover rounded-xl shadow-lg"
-              />
+              <Link
+                to="/contact"
+                className="inline-block px-8 py-3 rounded-md font-semibold text-white text-sm hover:opacity-90 transition-opacity"
+                style={{ background: "#E6A020" }}
+              >
+                GET SUPPORT
+              </Link>
             </div>
           </div>
         </div>
@@ -75,7 +70,7 @@ export default function Home() {
                 ))}
               </ul>
               <p className="mt-6 text-gray-600 text-sm md:text-base leading-relaxed">
-                NIVARAN Foundation is a non-profit organization dedicated to professionalizing community governance. We help Resident Welfare Associations (RWAs) overcome these challenges through legal support, advisory services, and training, making residential communities more transparent, accountable, and resilient.
+                NIVARAN addresses these challenges by acting as an independent watchdog and advisory body, helping RWAs adopt transparent, structured, and accountable governance practices.
               </p>
             </div>
             <div>
@@ -90,23 +85,27 @@ export default function Home() {
       </section>
 
       {/* The Vision */}
-      <section className="relative py-16 md:py-20 overflow-hidden">
-        <img src={imgVision} alt="Vision – city skyline" className="absolute inset-0 w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-black/65" />
-        <div className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-amber-400 text-sm uppercase tracking-widest font-semibold mb-3">The Vision</p>
-          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-4">
-            Strong neighborhoods create strong cities.
-          </h2>
-          <p className="text-gray-300 text-sm md:text-base leading-relaxed mb-8">
-            We envision transparent, democratic, accountable, and resilient RWAs that build trust and work with their community firmly. RWAs that help members live and work within their community living.
-          </p>
-          <Link
-            to="/about"
-            className="inline-block px-7 py-3 rounded-md font-semibold text-white text-sm border border-amber-500 hover:bg-amber-600 hover:border-amber-600 transition-colors"
-          >
-            EXPLORE OUR VISION
-          </Link>
+      <section className="py-10 md:py-14 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="relative overflow-hidden rounded-2xl">
+            <img src={imgVision} alt="Vision – city skyline" className="w-full h-72 md:h-96 object-cover contrast-110 saturate-110 brightness-105" />
+            <div className="absolute inset-0 bg-black/30 flex flex-col items-center justify-center text-center px-6">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-3">Our Vision</h2>
+              <p className="text-gray-100 text-base md:text-lg font-medium mb-3">
+                Strong neighborhoods create strong cities.
+              </p>
+              <p className="text-gray-200 text-sm md:text-base leading-relaxed max-w-xl mb-7">
+                We envision transparent, democratic, accountable, and resident-centric RWAs that foster trust, efficiency, and sustainable community living.
+              </p>
+              <Link
+                to="/about"
+                className="inline-block px-8 py-3 rounded-md font-semibold text-white text-sm hover:opacity-90 transition-opacity"
+                style={{ background: "#E6A020" }}
+              >
+                EXPLORE OUR VISION
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -128,18 +127,18 @@ export default function Home() {
               <Link
                 key={s.path}
                 to={s.path}
-                className="group rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow bg-white border border-gray-100"
+                className="group rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow"
               >
                 <div className="overflow-hidden">
                   <img
                     src={s.img}
                     alt={s.title}
-                    className="w-full h-40 object-cover group-hover:scale-105 transition-transform duration-300"
+                    className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
-                <div className="p-4 flex items-center justify-between">
-                  <span className="text-sm font-semibold text-gray-800">{s.title}</span>
-                  <ArrowRight size={16} className="text-amber-500 flex-shrink-0" />
+                <div className="px-4 py-3 flex items-center justify-between" style={{ background: "#E6A020" }}>
+                  <span className="text-sm font-bold text-gray-900">{s.title}</span>
+                  <ArrowRight size={16} className="text-gray-900 flex-shrink-0" />
                 </div>
               </Link>
             ))}
@@ -207,7 +206,7 @@ export default function Home() {
       </section>
 
       {/* Our Impact Goal */}
-      <section className="py-12 md:py-16">
+      <section className="pt-12 md:pt-16 pb-0">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
