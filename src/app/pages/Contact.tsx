@@ -32,7 +32,7 @@ export default function Contact() {
     setIsSubmitting(true);
     setSubmitStatus("idle");
     try {
-      const response = await fetch("https://formsubmit.co/ajax/nivaran@niwawatchfoundation.com", {
+      const response = await fetch("https://formsubmit.co/ajax/nivaran@rwawatchfoundation.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -259,7 +259,7 @@ export default function Contact() {
               {submitStatus === "error" && (
                 <div className="rounded-md bg-red-50 border border-red-200 px-4 py-3 text-sm text-red-700">
                   Something went wrong. Please try again or email us directly at{" "}
-                  <a href="mailto:nivaran@niwawatchfoundation.com" className="underline">nivaran@niwawatchfoundation.com</a>.
+                  <a href="mailto:nivaran@rwawatchfoundation.com" className="underline">nivaran@rwawatchfoundation.com</a>.
                 </div>
               )}
               <button
@@ -322,10 +322,10 @@ export default function Contact() {
                 <div>
                   <h4 className="font-bold text-gray-900 text-sm mb-1">Email</h4>
                   <a
-                    href="mailto:nivaran@niwawatchfoundation.com"
+                    href="mailto:nivaran@rwawatchfoundation.com"
                     className="text-gray-600 text-sm hover:text-amber-600 transition-colors break-all"
                   >
-                    nivaran@niwawatchfoundation.com
+                    nivaran@rwawatchfoundation.com
                   </a>
                 </div>
               </div>
