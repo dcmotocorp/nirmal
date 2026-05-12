@@ -10,6 +10,7 @@ import PolicyAdvocacy from "./pages/PolicyAdvocacy";
 import CapacityBuilding from "./pages/CapacityBuilding";
 import DisputeResolution from "./pages/DisputeResolution";
 import SustainabilityCommunity from "./pages/SustainabilityCommunity";
+import Impact from "./pages/Impact";
 
 function NotFound() {
   return (
@@ -38,6 +39,7 @@ export const router = createBrowserRouter([
       { path: "services/capacity-building", Component: CapacityBuilding },
       { path: "services/dispute-resolution", Component: DisputeResolution },
       { path: "services/sustainability-community", Component: SustainabilityCommunity },
+      { path: "impact", Component: Impact },
       { path: "*", Component: NotFound },
     ],
   },

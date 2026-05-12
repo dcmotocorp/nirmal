@@ -9,7 +9,9 @@ export default function LegalAssistance() {
       title="Legal Assistance"
       subtitle="Protecting resident rights through expert legal support and structured guidance. Navigating legal and compliance challenges within residential communities can be difficult without the right support. NIVARAN provides accessible legal support to residents and RWAs, ensuring disputes are addressed fairly and in accordance with applicable laws."
       heroImage={imgHero}
-      challenges="Residential communities today face a range of governance and operational challenges that often go unaddressed due to lack of structure and awareness. From legal ambiguities and financial mismanagement to communication gaps and unresolved disputes, these issues can impact trust, transparency, and overall quality of living. NIVARAN works to identify and address these gaps through expert consultation, expert guidance, and a community-focused approach, ensuring that RWAs and residents are better equipped to manage their responsibilities effectively."
+      challenges={`Residential communities today face a range of governance and operational challenges that often go unaddressed due to lack of structure and awareness.
+
+From legal ambiguities and financial mismanagement to communication gaps and unresolved disputes, these issues can impact trust, transparency, and overall quality of living. NIVARAN works to identify and address these gaps through structured systems, expert guidance, and a community-focused approach, ensuring that RWAs and residents are better equipped to manage their responsibilities effectively.`}
       whatWeOffer={[
         "Legal advisory for RWA and resident matters",
         "Drafting of notices, complaints, and representations",

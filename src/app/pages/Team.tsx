@@ -24,9 +24,9 @@ const teamMembers: TeamMember[] = [
     role: "Co-Founder & Director",
     description:
       "Provides strategic direction and leadership in governance and improvements and development. Drives the overall vision and policy framework of NIVARAN.",
-    contact: "+91 9811712986",
-    ngo: "+91 98181 12134",
-    image: imgVivek,
+    contact: "+91 99119 73990",
+    ngo: "+91 98118 12124",
+    image: imgVarsha,
     imageLeft: true,
   },
   {
@@ -34,8 +34,8 @@ const teamMembers: TeamMember[] = [
     role: "Co-Founder & Managing Director",
     description:
       "Oversees operations and drives implementation of governance frameworks throughout communities. Ensures day-to-day management and stakeholder engagement.",
-    contact: "+91 95715 06600",
-    ngo: "+91 98181 12134",
+    contact: "+91 83769 09630",
+    ngo: "+91 98118 12124",
     image: imgNarottam,
     imageLeft: false,
   },
@@ -44,9 +44,9 @@ const teamMembers: TeamMember[] = [
     role: "Co-Founder & Director",
     description:
       "Brings extensive experience in public administration, law enforcement, and governance advisory. Provides mentorship, policy guidance, and institutional credibility.",
-    contact: "+91 9841673104",
-    ngo: "+91 98181 12124",
-    image: imgAnil,
+    contact: "+91 96543 57576",
+    ngo: "+91 98118 12124",
+    image: imgAkash,
     imageLeft: true,
   },
   {
@@ -54,9 +54,9 @@ const teamMembers: TeamMember[] = [
     role: "Co-Founder & Research Analyst",
     description:
       "Leads research initiatives and contributes to policy development and analytical reports. Focuses on data-driven insights that support governance improvements.",
-    contact: "+91 9811880 4195",
-    ngo: "+91 98181 12124",
-    image: imgVarsha,
+    contact: "+91 88607 41250",
+    ngo: "+91 98118 12124",
+    image: imgVivek,
     imageLeft: false,
   },
   {
@@ -64,9 +64,9 @@ const teamMembers: TeamMember[] = [
     role: "Co-Founder & Research Analyst",
     description:
       "Supports research, data analysis, and project development across governance programmes. Works on community outreach and engagement strategies.",
-    contact: "+91 99985 99060",
-    ngo: "+91 98181 12134",
-    image: imgAkash,
+    contact: "+91 99535 30855",
+    ngo: "+91 98118 12124",
+    image: imgUdit,
     imageLeft: true,
   },
   {
@@ -74,9 +74,9 @@ const teamMembers: TeamMember[] = [
     role: "Legal Advisor & Research Lead",
     description:
       "Provides legal expertise and leads research tied to advisory for governance and compliance. Guides the legal framework and academic research of the foundation.",
-    contact: "+91 99880 72869",
-    ngo: "+91 98181 12134",
-    image: imgVipul,
+    contact: "+91 99901 23879",
+    ngo: "+91 98118 12124",
+    image: imgAnil,
     imageLeft: false,
   },
   {
@@ -84,9 +84,9 @@ const teamMembers: TeamMember[] = [
     role: "Legal Advisor",
     description:
       "Advocate Udit Chaturvedi is associated with our organization as Legal Advisor guiding our ongoing regulatory/statutory matters.",
-    contact: "+91 98807 72866",
-    ngo: "+91 98181 12124",
-    image: imgUdit,
+    contact: "+91 99682 11658",
+    ngo: "+91 98118 12124",
+    image: imgVipul,
     imageLeft: true,
   },
 ];

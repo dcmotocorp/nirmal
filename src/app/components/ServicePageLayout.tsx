@@ -57,9 +57,11 @@ export function ServicePageLayout({
 
       {/* Key Challenges */}
       <section className="py-12 md:py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Key Challenges We Address</h2>
-          <p className="text-gray-600 text-sm md:text-base leading-relaxed max-w-3xl">{challenges}</p>
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Key Challenges We Address</h2>
+          {challenges.split("\n\n").map((para, i) => (
+            <p key={i} className="text-gray-600 text-sm md:text-base leading-relaxed mb-4 last:mb-0">{para}</p>
+          ))}
         </div>
       </section>
 

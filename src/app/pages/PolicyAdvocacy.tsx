@@ -9,7 +9,7 @@ export default function PolicyAdvocacy() {
       title="Policy Advocacy"
       subtitle="Protecting resident rights through expert legal support and structured guidance. Effective housing governance requires strong policies and regulatory frameworks. NIVARAN works to improve these systems by engaging with authorities and stakeholders."
       heroImage={imgHero}
-      challenges="Effective housing governance requires strong policies and regulatory frameworks. NIVARAN works to improve these systems by engaging with authorities and stakeholders. Gaps in regulatory frameworks and inconsistent implementation often create confusion and inefficiencies in residential governance."
+      challenges={`Effective housing governance requires strong policies and regulatory frameworks. NIVARAN works to improve these systems by engaging with authorities and stakeholders.\n\nGaps in regulatory frameworks and inconsistent implementation often create confusion and inefficiencies in residential governance.`}
       whatWeOffer={[
         "Policy research and analysis",
         "Representation to authorities",

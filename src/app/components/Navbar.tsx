@@ -71,8 +71,8 @@ export function Navbar() {
               Our Team
             </Link>
             <Link
-              to="/contact"
-              className={`text-sm font-medium transition-colors hover:text-amber-600 ${isActive("/contact") ? "text-amber-600" : "text-gray-700"}`}
+              to="/impact"
+              className={`text-sm font-medium transition-colors hover:text-amber-600 ${isActive("/impact") ? "text-amber-600" : "text-gray-700"}`}
             >
               Impact
             </Link>
@@ -144,7 +144,7 @@ export function Navbar() {
               Our Team
             </Link>
             <Link
-              to="/contact"
+              to="/impact"
               className="block px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:bg-amber-50 hover:text-amber-700"
               onClick={() => setMobileOpen(false)}
             >
