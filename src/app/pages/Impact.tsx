@@ -25,9 +25,9 @@ export default function Impact() {
   return (
     <div>
       {/* Hero Section */}
-      <section className="bg-white py-14 md:py-20">
+      <section className="bg-white py-12 md:py-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3 leading-tight">
+          <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 mb-3 leading-tight">
             Shaping Better Community Living
           </h1>
           <p className="text-amber-600 font-semibold text-sm md:text-base mb-6">
@@ -42,16 +42,16 @@ export default function Impact() {
       {/* A More Seamless Way to Live */}
       <section className="bg-[#FFF8ED] py-12 md:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-            <div className="order-1">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+            <div>
               <img
                 src={imgBuildings}
                 alt="Urban residential community"
-                className="w-full h-56 sm:h-64 md:h-72 object-cover rounded-2xl shadow-md"
+                className="w-full h-64 md:h-80 object-cover rounded-xl shadow-md"
               />
             </div>
-            <div className="order-2">
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 mb-2 leading-tight">
+            <div>
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2 leading-tight">
                 A more seamless<br />way to live
               </h2>
               <p className="text-amber-600 font-semibold text-sm mb-5">Clarity, trust, and continuity</p>
@@ -71,7 +71,7 @@ export default function Impact() {
       </section>
 
       {/* Building Better Communities */}
-      <section className="bg-white py-14 md:py-20">
+      <section className="bg-white py-12 md:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10">
             <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 mb-3">
@@ -123,9 +123,9 @@ export default function Impact() {
       {/* Stories That Matter */}
       <section className="bg-white py-12 md:py-16 border-t border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
             <div>
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 mb-2">
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">
                 Stories That Matter
               </h2>
               <p className="text-amber-600 font-semibold text-sm mb-5">Real change, experienced daily</p>
@@ -143,7 +143,7 @@ export default function Impact() {
               <img
                 src={imgStories}
                 alt="Partnership and community trust"
-                className="w-full h-64 sm:h-72 md:h-80 object-cover rounded-2xl shadow-md"
+                className="w-full h-64 object-cover rounded-xl shadow-md"
               />
             </div>
           </div>
@@ -151,9 +151,9 @@ export default function Impact() {
       </section>
 
       {/* Our Approach */}
-      <section className="bg-[#FFF8ED] py-10 md:py-14">
+      <section className="bg-[#FFF8ED] py-12 md:py-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 mb-5">Our Approach</h2>
+          <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Our Approach</h2>
           <p className="text-gray-600 text-sm md:text-base leading-relaxed">
             We collaborate closely with RWAs, residents, and partners to understand challenges, implement practical solutions, and build systems that continue to deliver value well beyond intervention.
           </p>
@@ -161,28 +161,30 @@ export default function Impact() {
       </section>
 
       {/* Our Vision */}
-      <section className="relative py-14 md:py-20 overflow-hidden">
-        <img
-          src={imgVision}
-          alt="Vision - strong neighborhoods"
-          className="absolute inset-0 w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-black/45" />
-        <div className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-3">Our Vision</h2>
-          <p className="text-amber-300 font-semibold text-sm md:text-base mb-5">
-            Strong neighborhoods create strong cities.
-          </p>
-          <p className="text-gray-200 text-sm md:text-base leading-relaxed mb-8 max-w-2xl mx-auto">
-            We envision transparent, democratic, accountable, and resident-centric RWAs that foster trust, efficiency, and sustainable community living.
-          </p>
-          <Link
-            to="/about"
-            className="inline-block px-7 py-3 rounded-md font-semibold text-white text-sm hover:opacity-90 transition-opacity tracking-wide"
-            style={{ background: "#E6A020" }}
-          >
-            EXPLORE OUR VISION
-          </Link>
+      <section className="py-10 md:py-14 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="relative overflow-hidden rounded-2xl">
+            <img
+              src={imgVision}
+              alt="Vision - strong neighborhoods"
+              className="w-full h-72 md:h-96 object-cover"
+            />
+            <div className="absolute inset-0 bg-black/65 flex flex-col items-center justify-center text-center px-6">
+              <p className="text-amber-400 text-sm uppercase tracking-widest font-semibold mb-3">The Vision</p>
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-4">
+                Strong neighborhoods create strong cities.
+              </h2>
+              <p className="text-gray-300 text-sm md:text-base leading-relaxed mb-8 max-w-xl">
+                We envision transparent, democratic, accountable, and resident-centric RWAs that foster trust, efficiency, and sustainable community living.
+              </p>
+              <Link
+                to="/about"
+                className="inline-block px-7 py-3 rounded-md font-semibold text-white text-sm border border-amber-500 hover:bg-amber-600 hover:border-amber-600 transition-colors"
+              >
+                EXPLORE OUR VISION
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
     </div>
